@@ -9,11 +9,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
   </head>
-  <body>
+  <body class="text-black bg-white" >
    <!--Navbar-->
-  <div class="">
-  <!--TODO Edit the background color of the body and texts.-->
-  <nav class="navbar navbar-expand-lg bg-body m-5">
+  
+  
+  <nav class="navbar navbar-expand-lg m-5 border-bottom border-body">
   <div class="container-md justify-content-end">
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -21,49 +21,231 @@
     <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
       <ul class="navbar-nav align-items-end text-end m-2">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Home</a>
+          <a class="nav-link active fw-bold text-black" aria-current="page" href="#contact">Contact</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link active" href="#">About</a>
+          <a class="nav-link active fw-bold text-black" href="#about">About</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link active" href="#">Skill</a>
+          <a class="nav-link active fw-bold text-black" href="#skill">Skill</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link active">Projects</a>
+          <a class="nav-link active fw-bold text-black" href="#project">Projects</a>
         </li>
-        <li class="nav-item">
-          <button type="button" class="btn btn-secondary">Resume</button>
+        <!--Resume Start-->
+        <li class="nav-item"><!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Resume
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Resume</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <iframe src="Resume.pdf" width="100%" height="600px" style="border: none;">
+        This browser does not support PDFs. Please download the PDF to view it.
+        </iframe>
+      </div>
+    </div>
+  </div>
+</div>
         </li>
+        <!--Resume finish-->
       </ul>
     </div>
   </div>
 </nav>
 <br>
-<row>
+
   <!--Container and class to make the items have alignment with the viewport-->
- <div class="container">
-  <div class="row align-items-center">
+<div class="container">
+  <div class="row align-items-center justify-content-between">
   <!--The image and the header text-->  
-    <div class="col-12 col-md-5 me-5 mb-4 mb-md-0">
-      <h1 class="display-1 fw-bold">Temesgen</h1>
-    </div>
+  <div class="col-12 col-md-5 mb-4 mb-md-0">
+      <h1 class="display-1 fw-bold text-center text-md-start">Temesgen</h1>
+  </div>
     <!--Image-->
-    <div class="col-12 col-md-6 text-center">
-      <img src="My picture.png" class="img-fluid" alt="Temesgen holding a motherboard">
-    </div>
+  <div class="col-12 col-md-6 text-center">
+      <img src="photo_2026-03-17_05-59-22.jpg" class="img-fluid rounded-circle shadow" alt="Temesgen holding a motherboard">
+  </div>
     <!--Responsive layout mostly focoused on mobiles and when the screen become medium size-->
   </div>
-</div>
-</row>
+
 <!--some space-->
-<br>
+   <br>
 <!--About Me section-->
-<div class="m-5 p-5 col-8">
-  <h1 class="mb-3">About Me</h1>
-  <p class="font-family-s">I am an IT apprentice at Dev/Mission, where I am developing skills in troubleshooting hardware and software components of computers, Internet of Things (IoT), and website development skills that focus on front-end. I am also pursuing a two-year associate degree in information technology at Campus.edu, an online college focused on building strong, career-ready technology skills. As a bilingual speaker of Amharic and English, I am able to communicate and collaborate effectively with people from diverse backgrounds. My long-term goal in the tech industry is to break into the cybersecurity field and protect digital assets for organizations and individuals.</p>
-</div>
-</div>
+  <div class="m-5 p-5 col-8 bg-primary mx-auto text-center rounded text-white">
+    <h1 class="mb-3 fw-bold" id="about">About Me</h1>
+    
+    <p class="">I am an IT apprentice at Dev/Mission, where I am developing skills in troubleshooting hardware and software components of computers, Internet of Things (IoT), and website development skills that focus on front-end. I am also pursuing a two-year associate degree in information technology at Campus.edu, an online college focused on building strong, career-ready technology skills. As a bilingual speaker of Amharic and English, I am able to communicate and collaborate effectively with people from diverse backgrounds. My long-term goal in the tech industry is to break into the cybersecurity field and protect digital assets for organizations and individuals.</p>
+  </div>
+
+  <!--Skills-->
+  <div class="m-5"><!--Skills ALL Holder-->
+  <h1 class="mb-3 fw-bold text-center" id="skill">Skills</h1> 
+  
+  <!--Card 1-->
+  <div class="row g-4 mb-5">
+
+    
+    <div class="col-12 col-md-4">
+           <div class="card h-100"> 
+           <div class="card-body bg-success text-white">
+            
+             <h5 class="card-title">Technical Skills</h5>
+            <ul>
+              <li><strong>IT Hardware & Troubleshooting:</strong></li>
+              <li><strong>System & Network Security:</strong></li>
+              <li><strong>Technical Support & Lab Diagnostics:</strong></li>
+              <li><strong>IoT & Electronics Prototyping:</strong></li>
+              <li><strong>Embedded Programming:</strong></li>
+              <li><strong>Frontend Web Development:</strong></li>
+            </ul>
+            </div>
+           </div>
+          </div>
+      
+    
+      <!--Card 2-->
+          <div class="col-12 col-md-4 text-white">
+           <div class="card h-100"> 
+           <div class="card-body bg-success text-white">
+            
+             <h5 class="card-title">Soft skills</h5>
+            <ul>
+              <li><strong>Patient Problem Solver</strong></li>
+              <li><strong>Clear Communicator</strong></li>
+              <li><strong>Active Listener</strong></li>
+              <li><strong>Collaborative Team Player</strong></li>
+              <li><strong>Dedicated & Motivated</strong></li>
+              <li><strong>Reliable & Punctual</strong></li>
+              <li><strong>Self-Aware & Adaptable</strong></li>
+              <li><strong>Bilingual: Amharic/English</strong></li>
+            </ul>
+               
+              </div>
+           </div>
+          </div>
+    <!--card 3-->
+        <div class="col-12 col-md-4 ">
+           <div class="card h-100"> 
+           <div class="card-body bg-success text-white">
+            
+             <h5 class="card-title">Tools & Technologies</h5>
+            <ul>
+              <li><strong>Operating Systems: Windows, macOS, Kali Linux</strong></li>
+              <li><strong>IT Ticketing: Issue Trax</strong></li>
+              <li><strong>Virtualization: VMware</strong></li>
+              <li><strong>Network Diagnostics: Angry IP Scanner</strong></li>
+              <li><strong>Web Development: VS Code, Bootstrap</strong></li>
+              <li><strong>UI/UX Design: Figma</strong></li>
+            </ul>
+            </div>
+           </div>
+          </div>
+    <!--All cards end-->
+  </div>
+ </div><!--Row end-->
+
+ <div>
+
+ </div>
+ <!--Heading Projects-->
+ <section class="m-5" id="project">
+ 
+  <h1 class="fw-bold mb-3 text-center" id="skill">Projects</h1>
+ <!--Project container-->
+  <div>
+     <div class="row">
+<!--Class 1-->
+      <div class="col-12 col-lg-8 mx-auto mb-5">
+        <div class="card shadow border-0">
+          <div class="card-body text-center">
+           <h2>Break and Build</h2>
+          </div>
+          <img src="My picture.png" class="img-fluid w-50 d-block mx-auto my-4 rounded">
+          <div class="card-body mx-5">
+            <ul>
+              <li><b>Strategic Teardown:</b> Carefully dismantled the hardware component by component to analyze the internal architecture and fully understand how the system was originally put together.</li>
+              <li><b>Layout & Cable Management Analysis:</b> Evaluated the original design and wiring routes, specifically examining the cable management to identify opportunities for better airflow, organization, and a cleaner aesthetic.</li>
+              <li><b>Precision Reassembly:</b> Rebuilt the system from the ground up, applying improved routing techniques and ensuring optimal seating and connection for all hardware parts.</li>
+              <li><b>Optimization &  Testing:</b> Successfully restored the system to full working order with improved efficiency, demonstrating strong hands-on technical and hardware troubleshooting skills.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+<!--Card 2-->
+       <div class="col-12 col-lg-8 mx-auto mb-5">
+        <div class="card shadow border-0">
+          <div class="card-body text-center">
+           <h2>IoT</h2>
+          </div>
+          <video style="max-width: 200px; width: 100%; height: 250px; object-fit: cover;" autoplay loop muted class="mx-auto">
+            <source src="IoT Project.MOV" type="video/mp4">
+            <source src="IoT Project.MOV" type="video/WebM">
+            <source >
+          </video>
+            <div class="card-body mx-5 my-4">
+            <ul>
+              <li><strong>Hardware Integration:</strong> Successfully wired an I2C OLED display to a microcontroller using the SDA, SCL, Power, and Ground pins to output visual information.</li>
+              <li><strong>Software & Library Implementation:</strong> Programmed the display using C++ by importing and configuring the Adafruit SSD1306 and GFX libraries to control the screen output.</li>
+              <li><strong>Algorithmic Logic:</strong> Applied fundamental programming concepts like arrays and for loops to store text strings and create dynamic, scrolling text effects.</li>
+              <li><strong>Hardware-Software Synergy:</strong> Successfully wrote a program to output a custom message (displaying my name) by combining physical circuit building with code logic.</li>
+            
+            </ul>
+          </div>
+        </div>
+      </div>
+<!--Card 3-->
+      <div class="col-12 col-lg-8 mx-auto mb-5">
+        <div class="card shadow border-0">
+          <div class="card-body text-center">
+           <h2>Song lyrics project</h2>
+          </div>
+          <img src="Lyrics Page.png" class="img-fluid w-50 d-block mx-auto my-4 rounded">
+          <div class="card-body mx-5">
+            <ul>
+              <li><strong>Semantic HTML Structuring:</strong> Built a well-organized webpage from scratch using core HTML5 tags to properly structure headings, paragraphs, lists, and metadata.</li>
+              <li><strong>Custom CSS Styling:</strong> Applied custom CSS rules to control typography, color palettes, and visual hierarchy, ensuring the Amharic text is highly readable and aesthetically pleasing.</li>
+              <li><strong>Advanced Visual Layouts:</strong> Successfully implemented background image properties to create a custom parchment-paper text container and managed text alignment within it.</li>
+              <li><strong>Media Integration:</strong> Integrated external multimedia by properly embedding an interactive YouTube iframe and aligning it within the page's overall layout.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+</section> 
+   
+
+
+</div><!--End of the Container-->
+
+<footer id="contact">
+   <h1 class="p-3 ms-3"><b>Contact</b></h1>
+   <div class="d-flex justify-content-center gap-4 mb-5 ms-5">
+     
+    <a href="http://www.linkedin.com/in/temesgen-m"> 
+      <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+        <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+      </svg>
+    </a>
+    <div class="col mb-5">
+      <a href="https://github.com/walelgnet-gif">
+        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+        </svg>
+      </a>
+    </div>
+    
+  </div>
+</footer> 
+ <!--Logos and contact section-->
+  
 
 
 
