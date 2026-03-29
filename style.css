@@ -1,0 +1,19 @@
+.nav-link:hover{
+  color: hsl(0, 10%, 40%) !important; /*strictly tell color to change when hovered which allows to break the bootstrap strict rule of not changing*/
+}
+    /* The 'Active' state (the section the user is currently on) */
+.navbar-nav .nav-link.active {
+    background-color: rgba(0, 0, 0, 0.04); /* Very subtle gray box */
+    border-radius: 6px;                    /* Rounded corners for the box */
+    border-bottom: 3px solid hsl(0, 10%, 40%); /* The unique underline */
+    color: hsl(0, 10%, 20%) !important;    /* Slightly darker text */
+    padding-left: 12px;                    /* Adding a bit of horizontal space */
+    padding-right: 12px;
+    transition: all 0.3s ease;             /* Makes the effect pop in smoothly */
+}
+
+/* Adding a similar, even lighter effect for hovering */
+.nav-link:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+    border-bottom: 3px solid rgba(0, 0, 0, 0.1); 
+}
